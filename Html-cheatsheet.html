@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Cheat Sheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">AS.</h2>
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="basketball.html">Basketball</a></li>
+            <li><a href="html-cheatsheet.html" class="active">HTML Guide</a></li>
+        </ul>
+        <button id="themeBtn" class="theme-btn">Dark Mode</button>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <h1>HTML Cheat Sheet</h1>
+        <p>A collection of useful HTML tags and examples.</p>
+    </section>
+
+    <section class="content-card">
+        <h2>Basic HTML Structure</h2>
+        <p>Every HTML document starts with a basic structure.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    Hello World!
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <section class="content-card">
+        <h2>Common HTML Elements</h2>
+
+        <table>
+            <tr>
+                <th>Element</th>
+                <th>Purpose</th>
+                <th>Example</th>
+            </tr>
+            <tr><td>&lt;h1&gt;</td><td>Main heading</td><td>&lt;h1&gt;Hello&lt;/h1&gt;</td></tr>
+            <tr><td>&lt;h2&gt;</td><td>Second heading</td><td>&lt;h2&gt;About&lt;/h2&gt;</td></tr>
+            <tr><td>&lt;p&gt;</td><td>Paragraph</td><td>&lt;p&gt;Text&lt;/p&gt;</td></tr>
+            <tr><td>&lt;a&gt;</td><td>Hyperlink</td><td>&lt;a href="page.html"&gt;Link&lt;/a&gt;</td></tr>
+            <tr><td>&lt;img&gt;</td><td>Displays an image</td><td>&lt;img src="photo.jpg" alt="Photo"&gt;</td></tr>
+            <tr><td>&lt;div&gt;</td><td>Groups content</td><td>&lt;div&gt;Content&lt;/div&gt;</td></tr>
+            <tr><td>&lt;span&gt;</td><td>Inline container</td><td>&lt;span&gt;Text&lt;/span&gt;</td></tr>
+            <tr><td>&lt;br&gt;</td><td>Line break</td><td>Hello&lt;br&gt;World</td></tr>
+            <tr><td>&lt;hr&gt;</td><td>Horizontal line</td><td>&lt;hr&gt;</td></tr>
+            <tr><td>&lt;ul&gt;</td><td>Unordered list</td><td>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</td></tr>
+            <tr><td>&lt;ol&gt;</td><td>Ordered list</td><td>&lt;ol&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ol&gt;</td></tr>
+            <tr><td>&lt;li&gt;</td><td>List item</td><td>&lt;li&gt;Apple&lt;/li&gt;</td></tr>
+            <tr><td>&lt;table&gt;</td><td>Creates a table</td><td>&lt;table&gt;...&lt;/table&gt;</td></tr>
+            <tr><td>&lt;form&gt;</td><td>Creates a form</td><td>&lt;form&gt;...&lt;/form&gt;</td></tr>
+            <tr><td>&lt;input&gt;</td><td>Accepts user input</td><td>&lt;input type="text"&gt;</td></tr>
+            <tr><td>&lt;button&gt;</td><td>Creates a button</td><td>&lt;button&gt;Click&lt;/button&gt;</td></tr>
+            <tr><td>&lt;header&gt;</td><td>Page header</td><td>&lt;header&gt;...&lt;/header&gt;</td></tr>
+            <tr><td>&lt;footer&gt;</td><td>Page footer</td><td>&lt;footer&gt;...&lt;/footer&gt;</td></tr>
+        </table>
+    </section>
+
+    <section class="content-card">
+        <h2>Useful HTML Attributes</h2>
+        <ul>
+            <li><strong>href:</strong> Specifies a link destination.</li>
+            <li><strong>src:</strong> Specifies an image or script location.</li>
+            <li><strong>alt:</strong> Provides alternative image text.</li>
+            <li><strong>id:</strong> Gives an element a unique identifier.</li>
+            <li><strong>class:</strong> Groups elements for styling.</li>
+            <li><strong>type:</strong> Specifies an input or button type.</li>
+            <li><strong>placeholder:</strong> Shows example input text.</li>
+            <li><strong>target:</strong> Specifies where a linked page opens.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Arshnoor Singh</p>
+</footer>
+
+<button id="topBtn">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
